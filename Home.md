@@ -7,7 +7,7 @@
 |:---:|:---:|
 | Curso | Ciência da Computação |
 | Disciplina | Redes de Computadores II |
-| Turma | BCC-VII|
+| Turma |BCC - VII |
 | Professor | [Paulo Henrique S. Barbosa](https://github.com/agenteph) |
 | Aluno(a) | Joana Cristina Carvalho Silva |
 
