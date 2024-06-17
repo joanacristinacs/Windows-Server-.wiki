@@ -265,7 +265,7 @@ O Active Directory Domain Services é um serviço de diretório desenvolvido pel
 2. Clique com o botão direito no nome do domínio, localizado no menu lateral esquerdo, e selecione "New" -> "Organizational unit". Isso abrirá uma janela para criar uma nova unidade organizacional.
 3. Digite o nome da unidade e clique em "OK".
 
-##7.3 Criando um novo usuário e adicionando-o a uma unidade organizacional
+## 7.3 Criando um novo usuário e adicionando-o a uma unidade organizacional
 1. Na página "Active Directory Users and Computers", clique com o botão direito no nome da unidade organizacional que você deseja adicionar um usuário, localizado no menu lateral esquerdo, e selecione "New" > "User". Isso abrirá uma janela para adicionar um novo usuário.
 2. Digite o nome, o sobrenome e o login do usuário. Em seguida, clique em "Next".
 3. Digite uma senha para o usuário e marque a opção "User must change password at next logon" para o usuário mudar a senha quando ele fizer seu primeiro acesso. Em seguida, clique em "Next".
